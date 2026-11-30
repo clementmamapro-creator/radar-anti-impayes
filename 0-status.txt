@@ -1,0 +1,15 @@
+run: 46467818866
+date: 2026-11-30T18:01:11Z
+commit: 3d5c7bc1886f2082f15df1e9fe3b9d3196063b73
+inspect: success
+ingest: success
+build: success
+train: success
+summary: success
+upload: success
+corpus: success
+rageval: failure
+export: success
+release: success
+/dev/root       145G   61G   84G  43% /
+Mem:           15983         974       10854          52        4552       15008
